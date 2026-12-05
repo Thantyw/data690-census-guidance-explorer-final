@@ -1,0 +1,29 @@
+check,status,detail
+Bar schema,PASS,Required fields
+Bar geography,PASS,Five selected jurisdictions
+Bar year,PASS,YEAR = 2023
+Bar employment,PASS,Complete and nonnegative
+Slope schema,PASS,Required fields
+Slope geography,PASS,Five selected jurisdictions
+Slope payroll,PASS,Complete and nonnegative
+Table schema,PASS,Required fields
+Table geography,PASS,Five selected jurisdictions
+Table measures,PASS,Complete and nonnegative
+BarChart_Python execution,PASS,Return code 0
+BarChart_R execution,PASS,Return code 0
+SlopeDiagram_Python execution,PASS,Return code 0
+SlopeDiagram_R execution,PASS,Return code 0
+Table_Python execution,PASS,Return code 0
+Table_R execution,PASS,Return code 0
+Artifact: BarChart_CBP_2023_Employment.png,PASS,"176,030 bytes"
+Artifact: BarChart_CBP_2023_Employment_R.png,PASS,"118,307 bytes"
+Artifact: SlopeDiagram_CBP_2018_2023_AnnualPayroll.png,PASS,"329,587 bytes"
+Artifact: SlopeDiagram_CBP_2018_2023_AnnualPayroll_R.png,PASS,"241,052 bytes"
+Artifact: Table_CBP_2023_Business_Measures.csv,PASS,280 bytes
+Artifact: Table_CBP_2023_Business_Measures.html,PASS,"3,249 bytes"
+Artifact: Table_CBP_2023_Business_Measures_R.csv,PASS,312 bytes
+Artifact: Table_CBP_2023_Business_Measures_R.html,PASS,"2,923 bytes"
+Table Python/R columns,PASS,True
+Table Python/R exact values,PASS,True
+Expected 2023 employment,PASS,"{'Delaware': 457635, 'District of Columbia': 558653, 'Maryland': 2468367, 'Pennsylvania': 5713846, 'Virginia': 3581650}"
+Expected nominal payroll changes,PASS,"{'Delaware': 10.2, 'District of Columbia': 13.3, 'Maryland': 36.2, 'Pennsylvania': 81.3, 'Virginia': 62.4}"
