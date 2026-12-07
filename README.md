@@ -3,6 +3,8 @@
 DATA 690 Analytics Capstone · University of Maryland Global Campus  
 Prepared by Thant Win for the Census Bureau capstone project team
 
+Link -> [https://thantyw.github.io/data690-census-guidance-explorer-final/]
+
 This static website brings together six visualization guides, four reusable design components, and nine reproducible examples using public Census data. It is a capstone project deliverable. The [Census Bureau data visualization standards draft](https://emolfino-census.github.io/data-design-standards/) provides the broader project context.
 
 ## Open the website
